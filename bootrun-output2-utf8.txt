@@ -1,0 +1,1693 @@
+﻿> Task :compileJava FAILED
+.\gradlew : 
+At line:1 char:110
++ ... ion Ignore; .\gradlew bootRun --stacktrace *> .\bootrun-output2.txt 2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> java.io.IOException: Unable to delete directory 
+'C:\Users\user\OneDrive\Documents\demo\build\classes\java\main'
+    Failed to delete some children. This might happen because a process has 
+files open or has its working directory set in the target directory.
+    - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+\demo\controller
+    - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+\demo\model
+    - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+\demo\repository
+    - 
+C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\demo
+    - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+    - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com
+
+* Try:
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by 
+Develocity).
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task 
+':compileJava'.
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(
+CatchExceptionTaskExecuter.java:38)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTa
+sk(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Even
+tFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Even
+tFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOpe
+rationWorker.execute(DefaultBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:67)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defaul
+tBuildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:167)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultB
+uildOperationRunner.java:60)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuil
+dOperationRunner.java:54)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Eve
+ntFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultN
+odeExecutor.java:55)
+	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.j
+ava:34)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutor
+sAction.execute(DefaultTaskExecutionGraph.java:355)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutor
+sAction.execute(DefaultTaskExecutionGraph.java:343)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwar
+eExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOp
+erationRef.java:84)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwar
+eExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwar
+eExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defaul
+tPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPla
+nExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExec
+ute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManage
+dExecutor.java:47)
+Caused by: java.io.UncheckedIOException: java.io.IOException: Unable to delete 
+directory 'C:\Users\user\OneDrive\Documents\demo\build\classes\java\main'
+  Failed to delete some children. This might happen because a process has 
+files open or has its working directory set in the target directory.
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\d
+emo\controller
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\d
+emo\model
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\d
+emo\repository
+  - 
+C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\demo
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com
+	at org.gradle.internal.UncheckedException.throwAsUncheckedException(UncheckedE
+xception.java:63)
+	at org.gradle.internal.UncheckedException.throwAsUncheckedException(UncheckedE
+xception.java:42)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutput
+Property(RemovePreviousOutputsStep.java:127)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExec
+ution.java:365)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclus
+ivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutabl
+e(RemovePreviousOutputsStep.java:63)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutabl
+e(RemovePreviousOutputsStep.java:39)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(Br
+oadcastChangingOutputsStep.java:42)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(Br
+oadcastChangingOutputsStep.java:24)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execut
+e(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execut
+e(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(
+ResolveInputChangesStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(
+ResolveInputChangesStep.java:28)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Buil
+dCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCa
+cheStep.java:76)
+	at org.gradle.internal.Either$Right.fold(Either.java:176)
+	at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.j
+ava:74)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.j
+ava:49)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(
+StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable(
+StoreExecutionStateStep.java:35)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpT
+oDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipU
+pToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateSt
+ep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateSt
+ep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedSt
+ep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedSt
+ep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeD
+elegate(ResolveMutableCachingStateStep.java:70)
+	at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.executeD
+elegate(ResolveMutableCachingStateStep.java:32)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute
+(AbstractResolveCachingStateStep.java:69)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute
+(AbstractResolveCachingStateStep.java:37)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Resol
+veChangesStep.java:63)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Resol
+veChangesStep.java:34)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(Va
+lidateStep.java:79)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(Va
+lidateStep.java:65)
+	at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+	at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateSt
+ep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.
+executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.
+execute(CaptureMutableStateBeforeExecutionStep.java:65)
+	at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep.
+execute(CaptureMutableStateBeforeExecutionStep.java:45)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNon
+EmptySources(SkipEmptyMutableWorkStep.java:210)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable
+(SkipEmptyMutableWorkStep.java:90)
+	at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutable
+(SkipEmptyMutableWorkStep.java:53)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSte
+p.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeM
+utable(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.executeM
+utable(LoadPreviousExecutionStateStep.java:23)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(H
+andleStaleOutputsStep.java:77)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(H
+andleStaleOutputsStep.java:43)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execu
+teMutable$0(AssignMutableWorkspaceStep.java:34)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskE
+xecution.java:305)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutab
+le(AssignMutableWorkspaceStep.java:30)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMutab
+le(AssignMutableWorkspaceStep.java:21)
+	at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipeli
+neStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipeli
+neStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lam
+bda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.exe
+cute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.exe
+cute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCache
+Step.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCache
+Step.java:34)
+	at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+	at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Default
+ExecutionEngine.java:68)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeI
+fValid(ExecuteActionsTaskExecuter.java:132)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(
+ExecuteActionsTaskExecuter.java:121)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecute
+r.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.ex
+ecute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exec
+ute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execu
+te(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Skip
+OnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(
+CatchExceptionTaskExecuter.java:36)
+	... 23 more
+Caused by: java.io.IOException: Unable to delete directory 
+'C:\Users\user\OneDrive\Documents\demo\build\classes\java\main'
+  Failed to delete some children. This might happen because a process has 
+files open or has its working directory set in the target directory.
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\d
+emo\controller
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\d
+emo\model
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\d
+emo\repository
+  - 
+C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\demo
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+  - C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com
+	at org.gradle.internal.file.impl.DefaultDeleter.throwWithHelpMessage(DefaultDe
+leter.java:233)
+	at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDelet
+er.java:117)
+	at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultDe
+leter.java:90)
+	at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultDe
+leter.java:82)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutput
+Property(RemovePreviousOutputsStep.java:121)
+	... 98 more
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\user\OneDrive\Docume
+nts\demo\build\classes\java\main\com\example\demo\controller
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsExcept
+ion.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:103)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:108)
+		at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSyste
+mProvider.java:269)
+		at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFil
+eSystemProvider.java:110)
+		at java.base/java.nio.file.Files.deleteIfExists(Files.java:1084)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteFile(DefaultDeleter.jav
+a:198)
+		at org.gradle.internal.file.impl.DefaultDeleter.tryHardToDelete(DefaultDelete
+r.java:186)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:143)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:115)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:90)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:82)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutpu
+tProperty(RemovePreviousOutputsStep.java:121)
+		at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExe
+cution.java:365)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclu
+sivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:63)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:39)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:42)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:24)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:69)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:46)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:39)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:28)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Bui
+ldCacheStep.java:189)
+		at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildC
+acheStep.java:76)
+		at org.gradle.internal.Either$Right.fold(Either.java:176)
+		at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:74)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:49)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:46)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:35)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUp
+ToDateStep.java:75)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(Skip
+UpToDateStep.java:53)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:53)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:35)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:70)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:32)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:69)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:37)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:63)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:34)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:79)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:65)
+		at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateS
+tep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNo
+nEmptySources(SkipEmptyMutableWorkStep.java:210)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:90)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:53)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSt
+ep.execute(MarkSnapshottingInputsStartedStep.java:38)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:36)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:23)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:77)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:43)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$exec
+uteMutable$0(AssignMutableWorkspaceStep.java:34)
+		at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(Task
+Execution.java:305)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:30)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:21)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:40)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:23)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.la
+mbda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:67)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:39)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:46)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:34)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+		at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Defaul
+tExecutionEngine.java:68)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+IfValid(ExecuteActionsTaskExecuter.java:132)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+(ExecuteActionsTaskExecuter.java:121)
+		at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecut
+er.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+		at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.e
+xecute(ResolveTaskExecutionModeExecuter.java:51)
+		at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exe
+cute(FinalizePropertiesTaskExecuter.java:46)
+		at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.exec
+ute(SkipTaskWithNoActionsExecuter.java:57)
+		at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Ski
+pOnlyIfTaskExecuter.java:74)
+		at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute
+(CatchExceptionTaskExecuter.java:36)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeT
+ask(EventFiringTaskExecuter.java:77)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:55)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:52)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:210)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:205)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:67)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:167)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBui
+ldOperationRunner.java:54)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Ev
+entFiringTaskExecuter.java:52)
+		at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(Default
+NodeExecutor.java:55)
+		at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.
+java:34)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:355)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:343)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildO
+perationRef.java:84)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defau
+ltPlanExecutor.java:459)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPl
+anExecutor.java:376)
+		at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExe
+cute(ExecutorPolicy.java:64)
+		at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManag
+edExecutor.java:47)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExec
+utor.java:1095)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExe
+cutor.java:619)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\user\OneDrive\Docume
+nts\demo\build\classes\java\main\com\example\demo\model
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsExcept
+ion.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:103)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:108)
+		at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSyste
+mProvider.java:269)
+		at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFil
+eSystemProvider.java:110)
+		at java.base/java.nio.file.Files.deleteIfExists(Files.java:1084)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteFile(DefaultDeleter.jav
+a:198)
+		at org.gradle.internal.file.impl.DefaultDeleter.tryHardToDelete(DefaultDelete
+r.java:186)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:143)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:115)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:90)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:82)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutpu
+tProperty(RemovePreviousOutputsStep.java:121)
+		at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExe
+cution.java:365)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclu
+sivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:63)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:39)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:42)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:24)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:69)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:46)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:39)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:28)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Bui
+ldCacheStep.java:189)
+		at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildC
+acheStep.java:76)
+		at org.gradle.internal.Either$Right.fold(Either.java:176)
+		at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:74)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:49)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:46)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:35)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUp
+ToDateStep.java:75)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(Skip
+UpToDateStep.java:53)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:53)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:35)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:70)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:32)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:69)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:37)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:63)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:34)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:79)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:65)
+		at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateS
+tep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNo
+nEmptySources(SkipEmptyMutableWorkStep.java:210)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:90)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:53)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSt
+ep.execute(MarkSnapshottingInputsStartedStep.java:38)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:36)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:23)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:77)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:43)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$exec
+uteMutable$0(AssignMutableWorkspaceStep.java:34)
+		at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(Task
+Execution.java:305)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:30)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:21)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:40)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:23)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.la
+mbda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:67)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:39)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:46)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:34)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+		at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Defaul
+tExecutionEngine.java:68)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+IfValid(ExecuteActionsTaskExecuter.java:132)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+(ExecuteActionsTaskExecuter.java:121)
+		at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecut
+er.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+		at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.e
+xecute(ResolveTaskExecutionModeExecuter.java:51)
+		at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exe
+cute(FinalizePropertiesTaskExecuter.java:46)
+		at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.exec
+ute(SkipTaskWithNoActionsExecuter.java:57)
+		at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Ski
+pOnlyIfTaskExecuter.java:74)
+		at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute
+(CatchExceptionTaskExecuter.java:36)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeT
+ask(EventFiringTaskExecuter.java:77)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:55)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:52)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:210)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:205)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:67)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:167)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBui
+ldOperationRunner.java:54)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Ev
+entFiringTaskExecuter.java:52)
+		at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(Default
+NodeExecutor.java:55)
+		at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.
+java:34)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:355)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:343)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildO
+perationRef.java:84)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defau
+ltPlanExecutor.java:459)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPl
+anExecutor.java:376)
+		at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExe
+cute(ExecutorPolicy.java:64)
+		at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManag
+edExecutor.java:47)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExec
+utor.java:1095)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExe
+cutor.java:619)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+	Suppressed: java.nio.file.AccessDeniedException: C:\Users\user\OneDrive\Docume
+nts\demo\build\classes\java\main\com\example\demo\repository
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsExcept
+ion.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:103)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:108)
+		at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSyste
+mProvider.java:269)
+		at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFil
+eSystemProvider.java:110)
+		at java.base/java.nio.file.Files.deleteIfExists(Files.java:1084)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteFile(DefaultDeleter.jav
+a:198)
+		at org.gradle.internal.file.impl.DefaultDeleter.tryHardToDelete(DefaultDelete
+r.java:186)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:143)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:115)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:90)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:82)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutpu
+tProperty(RemovePreviousOutputsStep.java:121)
+		at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExe
+cution.java:365)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclu
+sivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:63)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:39)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:42)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:24)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:69)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:46)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:39)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:28)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Bui
+ldCacheStep.java:189)
+		at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildC
+acheStep.java:76)
+		at org.gradle.internal.Either$Right.fold(Either.java:176)
+		at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:74)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:49)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:46)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:35)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUp
+ToDateStep.java:75)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(Skip
+UpToDateStep.java:53)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:53)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:35)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:70)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:32)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:69)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:37)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:63)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:34)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:79)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:65)
+		at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateS
+tep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNo
+nEmptySources(SkipEmptyMutableWorkStep.java:210)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:90)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:53)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSt
+ep.execute(MarkSnapshottingInputsStartedStep.java:38)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:36)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:23)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:77)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:43)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$exec
+uteMutable$0(AssignMutableWorkspaceStep.java:34)
+		at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(Task
+Execution.java:305)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:30)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:21)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:40)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:23)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.la
+mbda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:67)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:39)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:46)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:34)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+		at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Defaul
+tExecutionEngine.java:68)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+IfValid(ExecuteActionsTaskExecuter.java:132)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+(ExecuteActionsTaskExecuter.java:121)
+		at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecut
+er.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+		at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.e
+xecute(ResolveTaskExecutionModeExecuter.java:51)
+		at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exe
+cute(FinalizePropertiesTaskExecuter.java:46)
+		at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.exec
+ute(SkipTaskWithNoActionsExecuter.java:57)
+		at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Ski
+pOnlyIfTaskExecuter.java:74)
+		at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute
+(CatchExceptionTaskExecuter.java:36)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeT
+ask(EventFiringTaskExecuter.java:77)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:55)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:52)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:210)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:205)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:67)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:167)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBui
+ldOperationRunner.java:54)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Ev
+entFiringTaskExecuter.java:52)
+		at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(Default
+NodeExecutor.java:55)
+		at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.
+java:34)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:355)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:343)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildO
+perationRef.java:84)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defau
+ltPlanExecutor.java:459)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPl
+anExecutor.java:376)
+		at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExe
+cute(ExecutorPolicy.java:64)
+		at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManag
+edExecutor.java:47)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExec
+utor.java:1095)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExe
+cutor.java:619)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+	Suppressed: java.nio.file.AccessDeniedException: 
+C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example\demo
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsExcept
+ion.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:103)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:108)
+		at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSyste
+mProvider.java:269)
+		at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFil
+eSystemProvider.java:110)
+		at java.base/java.nio.file.Files.deleteIfExists(Files.java:1084)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteFile(DefaultDeleter.jav
+a:198)
+		at org.gradle.internal.file.impl.DefaultDeleter.tryHardToDelete(DefaultDelete
+r.java:186)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:143)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:115)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:90)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:82)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutpu
+tProperty(RemovePreviousOutputsStep.java:121)
+		at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExe
+cution.java:365)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclu
+sivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:63)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:39)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:42)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:24)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:69)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:46)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:39)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:28)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Bui
+ldCacheStep.java:189)
+		at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildC
+acheStep.java:76)
+		at org.gradle.internal.Either$Right.fold(Either.java:176)
+		at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:74)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:49)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:46)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:35)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUp
+ToDateStep.java:75)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(Skip
+UpToDateStep.java:53)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:53)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:35)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:70)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:32)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:69)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:37)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:63)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:34)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:79)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:65)
+		at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateS
+tep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNo
+nEmptySources(SkipEmptyMutableWorkStep.java:210)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:90)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:53)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSt
+ep.execute(MarkSnapshottingInputsStartedStep.java:38)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:36)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:23)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:77)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:43)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$exec
+uteMutable$0(AssignMutableWorkspaceStep.java:34)
+		at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(Task
+Execution.java:305)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:30)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:21)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:40)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:23)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.la
+mbda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:67)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:39)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:46)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:34)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+		at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Defaul
+tExecutionEngine.java:68)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+IfValid(ExecuteActionsTaskExecuter.java:132)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+(ExecuteActionsTaskExecuter.java:121)
+		at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecut
+er.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+		at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.e
+xecute(ResolveTaskExecutionModeExecuter.java:51)
+		at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exe
+cute(FinalizePropertiesTaskExecuter.java:46)
+		at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.exec
+ute(SkipTaskWithNoActionsExecuter.java:57)
+		at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Ski
+pOnlyIfTaskExecuter.java:74)
+		at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute
+(CatchExceptionTaskExecuter.java:36)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeT
+ask(EventFiringTaskExecuter.java:77)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:55)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:52)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:210)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:205)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:67)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:167)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBui
+ldOperationRunner.java:54)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Ev
+entFiringTaskExecuter.java:52)
+		at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(Default
+NodeExecutor.java:55)
+		at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.
+java:34)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:355)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:343)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildO
+perationRef.java:84)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defau
+ltPlanExecutor.java:459)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPl
+anExecutor.java:376)
+		at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExe
+cute(ExecutorPolicy.java:64)
+		at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManag
+edExecutor.java:47)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExec
+utor.java:1095)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExe
+cutor.java:619)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+	Suppressed: java.nio.file.AccessDeniedException: 
+C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com\example
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsExcept
+ion.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:103)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:108)
+		at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSyste
+mProvider.java:269)
+		at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFil
+eSystemProvider.java:110)
+		at java.base/java.nio.file.Files.deleteIfExists(Files.java:1084)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteFile(DefaultDeleter.jav
+a:198)
+		at org.gradle.internal.file.impl.DefaultDeleter.tryHardToDelete(DefaultDelete
+r.java:186)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:143)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:115)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:90)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:82)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutpu
+tProperty(RemovePreviousOutputsStep.java:121)
+		at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExe
+cution.java:365)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclu
+sivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:63)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:39)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:42)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:24)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:69)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:46)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:39)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:28)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Bui
+ldCacheStep.java:189)
+		at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildC
+acheStep.java:76)
+		at org.gradle.internal.Either$Right.fold(Either.java:176)
+		at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:74)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:49)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:46)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:35)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUp
+ToDateStep.java:75)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(Skip
+UpToDateStep.java:53)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:53)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:35)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:70)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:32)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:69)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:37)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:63)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:34)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:79)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:65)
+		at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateS
+tep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNo
+nEmptySources(SkipEmptyMutableWorkStep.java:210)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:90)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:53)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSt
+ep.execute(MarkSnapshottingInputsStartedStep.java:38)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:36)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:23)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:77)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:43)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$exec
+uteMutable$0(AssignMutableWorkspaceStep.java:34)
+		at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(Task
+Execution.java:305)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:30)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:21)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:40)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:23)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.la
+mbda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:67)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:39)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:46)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:34)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+		at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Defaul
+tExecutionEngine.java:68)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+IfValid(ExecuteActionsTaskExecuter.java:132)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+(ExecuteActionsTaskExecuter.java:121)
+		at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecut
+er.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+		at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.e
+xecute(ResolveTaskExecutionModeExecuter.java:51)
+		at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exe
+cute(FinalizePropertiesTaskExecuter.java:46)
+		at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.exec
+ute(SkipTaskWithNoActionsExecuter.java:57)
+		at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Ski
+pOnlyIfTaskExecuter.java:74)
+		at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute
+(CatchExceptionTaskExecuter.java:36)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeT
+ask(EventFiringTaskExecuter.java:77)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:55)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:52)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:210)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:205)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:67)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:167)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBui
+ldOperationRunner.java:54)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Ev
+entFiringTaskExecuter.java:52)
+		at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(Default
+NodeExecutor.java:55)
+		at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.
+java:34)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:355)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:343)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildO
+perationRef.java:84)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defau
+ltPlanExecutor.java:459)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPl
+anExecutor.java:376)
+		at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExe
+cute(ExecutorPolicy.java:64)
+		at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManag
+edExecutor.java:47)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExec
+utor.java:1095)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExe
+cutor.java:619)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+	Suppressed: java.nio.file.AccessDeniedException: 
+C:\Users\user\OneDrive\Documents\demo\build\classes\java\main\com
+		at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsExcept
+ion.java:89)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:103)
+		at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsExceptio
+n.java:108)
+		at java.base/sun.nio.fs.WindowsFileSystemProvider.implDelete(WindowsFileSyste
+mProvider.java:269)
+		at java.base/sun.nio.fs.AbstractFileSystemProvider.deleteIfExists(AbstractFil
+eSystemProvider.java:110)
+		at java.base/java.nio.file.Files.deleteIfExists(Files.java:1084)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteFile(DefaultDeleter.jav
+a:198)
+		at org.gradle.internal.file.impl.DefaultDeleter.tryHardToDelete(DefaultDelete
+r.java:186)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:143)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:134)
+		at org.gradle.internal.file.impl.DefaultDeleter.deleteRecursively(DefaultDele
+ter.java:115)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:90)
+		at org.gradle.internal.file.impl.DefaultDeleter.ensureEmptyDirectory(DefaultD
+eleter.java:82)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep$2.visitOutpu
+tProperty(RemovePreviousOutputsStep.java:121)
+		at org.gradle.api.internal.tasks.execution.TaskExecution.visitOutputs(TaskExe
+cution.java:365)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.cleanupExclu
+sivelyOwnedOutputs(RemovePreviousOutputsStep.java:110)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:63)
+		at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutab
+le(RemovePreviousOutputsStep.java:39)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:42)
+		at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(B
+roadcastChangingOutputsStep.java:24)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:69)
+		at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execu
+te(CaptureOutputsAfterExecutionStep.java:46)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:39)
+		at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable
+(ResolveInputChangesStep.java:28)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(Bui
+ldCacheStep.java:189)
+		at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildC
+acheStep.java:76)
+		at org.gradle.internal.Either$Right.fold(Either.java:176)
+		at 
+org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:74)
+		at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.
+java:49)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:46)
+		at org.gradle.internal.execution.steps.StoreExecutionStateStep.executeMutable
+(StoreExecutionStateStep.java:35)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUp
+ToDateStep.java:75)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(Skip
+UpToDateStep.java:53)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:53)
+		at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateS
+tep.java:35)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedS
+tep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:70)
+		at org.gradle.internal.execution.steps.ResolveMutableCachingStateStep.execute
+Delegate(ResolveMutableCachingStateStep.java:32)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:69)
+		at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execut
+e(AbstractResolveCachingStateStep.java:37)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:63)
+		at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(Reso
+lveChangesStep.java:34)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:79)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.executeDelegate(V
+alidateStep.java:65)
+		at 
+org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:99)
+		at org.gradle.internal.execution.steps.ValidateStep$Mutable.execute(ValidateS
+tep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.executeMutable(CaptureMutableStateBeforeExecutionStep.java:86)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:65)
+		at org.gradle.internal.execution.steps.CaptureMutableStateBeforeExecutionStep
+.execute(CaptureMutableStateBeforeExecutionStep.java:45)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeWithNo
+nEmptySources(SkipEmptyMutableWorkStep.java:210)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:90)
+		at org.gradle.internal.execution.steps.SkipEmptyMutableWorkStep.executeMutabl
+e(SkipEmptyMutableWorkStep.java:53)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedSt
+ep.execute(MarkSnapshottingInputsStartedStep.java:38)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:36)
+		at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute
+Mutable(LoadPreviousExecutionStateStep.java:23)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:77)
+		at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(
+HandleStaleOutputsStep.java:43)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$exec
+uteMutable$0(AssignMutableWorkspaceStep.java:34)
+		at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(Task
+Execution.java:305)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:30)
+		at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.executeMuta
+ble(AssignMutableWorkspaceStep.java:21)
+		at 
+org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:26)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:40)
+		at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipel
+ineStep.java:23)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.la
+mbda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+		at java.base/java.util.Optional.orElseGet(Optional.java:364)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:67)
+		at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.ex
+ecute(ExecuteWorkBuildOperationFiringStep.java:39)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:46)
+		at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCach
+eStep.java:34)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:56)
+		at 
+org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:38)
+		at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(Defaul
+tExecutionEngine.java:68)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+IfValid(ExecuteActionsTaskExecuter.java:132)
+		at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute
+(ExecuteActionsTaskExecuter.java:121)
+		at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecut
+er.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+		at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.e
+xecute(ResolveTaskExecutionModeExecuter.java:51)
+		at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.exe
+cute(FinalizePropertiesTaskExecuter.java:46)
+		at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.exec
+ute(SkipTaskWithNoActionsExecuter.java:57)
+		at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(Ski
+pOnlyIfTaskExecuter.java:74)
+		at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute
+(CatchExceptionTaskExecuter.java:36)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeT
+ask(EventFiringTaskExecuter.java:77)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:55)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(Eve
+ntFiringTaskExecuter.java:52)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:210)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOp
+erationWorker.execute(DefaultBuildOperationRunner.java:205)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:67)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(Defau
+ltBuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:167)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(Default
+BuildOperationRunner.java:60)
+		at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBui
+ldOperationRunner.java:54)
+		at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(Ev
+entFiringTaskExecuter.java:52)
+		at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(Default
+NodeExecutor.java:55)
+		at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.
+java:34)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:355)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecuto
+rsAction.execute(DefaultTaskExecutionGraph.java:343)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildO
+perationRef.java:84)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+		at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwa
+reExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(Defau
+ltPlanExecutor.java:459)
+		at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPl
+anExecutor.java:376)
+		at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExe
+cute(ExecutorPolicy.java:64)
+		at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManag
+edExecutor.java:47)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExec
+utor.java:1095)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExe
+cutor.java:619)
+		at java.base/java.lang.Thread.run(Thread.java:1447)
+
+
+BUILD FAILED in 3s
+1 actionable task: 1 executed
